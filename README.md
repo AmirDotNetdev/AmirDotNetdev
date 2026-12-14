@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Amir - Developer Banner" />
+</p>
 # 👋 Hey, I'm Amir!
 
 ### Full-Stack Developer | .NET Engineer | Software Architecture Enthusiast
