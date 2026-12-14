@@ -19,7 +19,7 @@ I enjoy solving real-world problems, designing software architectures, building 
 ### Backend
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cs,dotnet,py](https://skillicons.dev/icons?i=cs,dotnet,py)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs,dotnet,py](https://skillicons.dev/icons?i=cs,dotnet,py)" alt="Backend Technologies" />
 \</p>
 
 - C# & ASP.NET Core
@@ -33,7 +33,7 @@ I enjoy solving real-world problems, designing software architectures, building 
 ### Frontend
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css,vite](https://skillicons.dev/icons?i=react,ts,js,html,css,vite)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css,vite](https://skillicons.dev/icons?i=react,ts,js,html,css,vite)" alt="Frontend Technologies" />
 \</p>
 
 - React.js & TypeScript
@@ -45,7 +45,7 @@ I enjoy solving real-world problems, designing software architectures, building 
 ### Database & Tools
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=sqlserver,git,github,visualstudio,vscode](https://skillicons.dev/icons?i=sqlserver,git,github,visualstudio,vscode)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,visualstudio,vscode](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)" alt="Development Tools" />
 \</p>
 
 - Microsoft SQL Server
@@ -88,16 +88,24 @@ I enjoy solving real-world problems, designing software architectures, building 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AmirDotNetdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=AmirDotNetdev\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDotNetdev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDotNetdev\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AmirDotNetdev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=AmirDotNetdev\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDotNetdev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDotNetdev\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=AmirDotNetdev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=AmirDotNetdev\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=AmirDotNetdev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=AmirDotNetdev\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/AmirDotNetdev](https://github.com/AmirDotNetdev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/AmirDotNetdev](https://github.com/AmirDotNetdev)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">   \<i>"Great software is built with curiosity, consistency, and a passion for solving problems."\</i>   \<br/>\<br/>   ⭐ Thanks for visiting my profile! \</p>
+\<p align="center">
+&#x20; \<i>"Great software is built with curiosity, consistency, and a passion for solving problems."\</i>
+&#x20; \<br/>\<br/>
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
